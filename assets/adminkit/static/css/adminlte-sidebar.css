@@ -1,0 +1,151 @@
+/* AdminLTE Formal Light Sidebar Styles */
+.sidebar {
+    background: #ffffff !important;
+    border-right: 1px solid #dee2e6 !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, .05) !important;
+    transition: width 0.3s ease-in-out;
+}
+
+.sidebar-content {
+    background: #ffffff !important;
+}
+
+.sidebar-brand {
+    background: #ffffff;
+    border-bottom: 1px solid #dee2e6;
+    padding: 1rem 1.25rem !important;
+    margin-bottom: 5px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    /* Stack vertically */
+    align-items: center;
+    justify-content: center;
+    text-decoration: none !important;
+}
+
+.sidebar-brand .brand-text {
+    color: #1a4d80 !important;
+    font-weight: 700 !important;
+    font-size: 1.5rem !important;
+    margin-left: 0 !important;
+    margin-top: 10px !important;
+    letter-spacing: 1.5px !important;
+    white-space: nowrap;
+    line-height: 1;
+    text-align: center;
+}
+
+.sidebar-brand img {
+    max-height: 85px !important;
+    /* Significant increase to dominate header */
+    width: auto;
+    transition: all 0.3s;
+}
+
+/* User Profile Section Removed */
+
+/* Sidebar Nav */
+.sidebar-nav {
+    padding: 0 0.5rem !important;
+    background: transparent !important;
+}
+
+.sidebar-header {
+    background: transparent !important;
+    color: #adb5bd !important;
+    padding: 0.75rem 0.75rem 0.25rem !important;
+    font-size: 0.7rem !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+}
+
+.sidebar-item {
+    margin: 2px 0 !important;
+}
+
+.sidebar-link {
+    background: transparent !important;
+    color: #495057 !important;
+    border-radius: 0.25rem !important;
+    padding: 0.6rem 0.75rem !important;
+    margin: 0 !important;
+    border: none !important;
+    font-size: 0.95rem !important;
+    font-weight: 400 !important;
+    display: flex !important;
+    align-items: center !important;
+    transition: all 0.2s ease-in-out;
+}
+
+.sidebar-link i {
+    width: 1.6rem !important;
+    margin-right: 0.5rem !important;
+    font-size: 1rem !important;
+    color: #6c757d !important;
+    text-align: center !important;
+}
+
+.sidebar-link:hover {
+    background-color: #f4f6f9 !important;
+    color: #007bff !important;
+    transform: none !important;
+}
+
+.sidebar-link:hover i {
+    color: #007bff !important;
+}
+
+/* Active State */
+.sidebar-item.active>.sidebar-link {
+    background-color: #007bff !important;
+    color: #fff !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .15) !important;
+}
+
+.sidebar-item.active>.sidebar-link i {
+    color: #fff !important;
+}
+
+/* Dropdown / Treeview */
+.sidebar-dropdown {
+    background: transparent !important;
+    padding-left: 1.25rem !important;
+}
+
+.sidebar-item.submenu .sidebar-link {
+    padding: 0.4rem 0.75rem !important;
+    font-size: 0.85rem !important;
+    border-radius: 0.25rem !important;
+}
+
+.sidebar-link[data-bs-toggle="collapse"]::after {
+    display: none !important;
+}
+
+.sidebar-link .fa-chevron-down {
+    font-size: 0.7rem !important;
+    color: #adb5bd !important;
+    transition: transform 0.3s ease-in-out;
+}
+
+.sidebar-link:hover .fa-chevron-down {
+    color: #007bff !important;
+}
+
+.sidebar-link:not(.collapsed) .fa-chevron-down {
+    transform: rotate(-90deg);
+}
+
+/* Scrollbar */
+.js-simplebar::-webkit-scrollbar {
+    width: 4px;
+}
+
+.js-simplebar::-webkit-scrollbar-thumb {
+    background: #dee2e6;
+    border-radius: 10px;
+}
+
+.js-simplebar::-webkit-scrollbar-track {
+    background: transparent;
+}
